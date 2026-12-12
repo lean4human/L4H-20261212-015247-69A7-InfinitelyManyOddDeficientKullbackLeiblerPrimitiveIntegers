@@ -24,6 +24,30 @@
           "value": "该问题询问，在正因子和严格小于自身两倍的奇数中，是否有无穷多个整数在达到因子对数和阈值的同时，其所有正真因子均低于该阈值。"
         }
       },
+      "review": {
+        "boundary_cases": "The sum includes one and the input itself. Equality at twice the input fails deficiency. A zero KL value is allowed at the input and fails the proper-divisor test.",
+        "correspondence": {
+          "conclusion": "There are infinitely many qualifying positive odd integers, equivalently one above each natural-number bound.",
+          "correspondence": "The natural-number comprehension expresses positivity and oddness, compares exponent-one sigma with twice the input, and uses the local real divisor logarithm for both sign tests.",
+          "definitions": "Section One gives the positive-divisor domain, totient, strict deficiency, and the weighted logarithm sum. Definition One supplies the two KL-primitivity tests.",
+          "hypotheses": "A qualifying positive odd integer has positive divisor sum strictly less than twice its value, has nonnegative KL, and has negative KL at every positive proper divisor.",
+          "reviewer": "site-review-o7YnPgKzmph7Gd3lxM9V_FfP51mudkdMtAWvFZcLOhM",
+          "scope": "The target covers the second numbered question in full. Conjecture Fifteen concerns all deficient KL-primitive integers. The first question concerns simultaneous primitive non-deficiency and KL-primitivity.",
+          "source_statement": "The second numbered question after Conjecture Fifteen asks whether infinitely many numbers are odd, deficient, and KL-primitive."
+        },
+        "dependencies": "The target imports Mathlib for divisors, totient and sigma functions, finite sums, oddness, real logarithms, and infinitude of sets.",
+        "domains": "Candidates and divisors are natural numbers. Candidates are positive and the divisor sums use positive divisors. The logarithm and arithmetic comparisons are real.",
+        "evidence": {
+          "audit_sha256": "5141da63888ad37a7ba70ee6f63752e756e449894d4608b8bc5ff2f8b5c4eea6",
+          "owner_pull_request": 1,
+          "proposal_sha256": "fb8489910b6fc937ad22878781f050cb3230d46469cfb6e328639c6b6853af90"
+        },
+        "nonvacuity": "Table Two gives the deficient odd example 315, which also appears in the paper’s list of KL-primitive numbers. The assertion requires an infinite family.",
+        "preparer": "site-publication-27de981bb66fd89f2499a66b1b58f06f9c50c4a4",
+        "reviewer": "site-review-o7YnPgKzmph7Gd3lxM9V_FfP51mudkdMtAWvFZcLOhM",
+        "source_sha256": "a65f783dd84749aa40ee1cdaef6e599a3a36a62ab68d32beb92c289d95c58521",
+        "target_digest": "5bcaf44cea5d00b5eeb82abf900059c5285c93afd2b50ebaf4b97263c1e831de"
+      },
       "source": {
         "authors": [
           "Joshua Zelinsky",
@@ -35,7 +59,7 @@
         "revision": "27de981bb66fd89f2499a66b1b58f06f9c50c4a4",
         "sha256": "a65f783dd84749aa40ee1cdaef6e599a3a36a62ab68d32beb92c289d95c58521"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "5bcaf44cea5d00b5eeb82abf900059c5285c93afd2b50ebaf4b97263c1e831de"
     }
   }
