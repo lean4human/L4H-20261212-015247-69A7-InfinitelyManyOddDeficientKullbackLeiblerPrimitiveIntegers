@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-015247-69A7-InfinitelyManyOddDeficientKullbackLeiblerPrimitiveIntegers",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For a positive integer $n$, define\n$$\n\\operatorname{KL}(n)=\\sum_{d\\mid n} d\\log\\!\\left(\\frac{d}{2\\varphi(d)}\\right).\n$$\nHere $\\varphi$ is Euler's totient function and the sum is over all positive divisors of $n$, including $1$ and $n$. An integer $n$ is deficient if $\\sigma(n)<2n$, where $\\sigma(n)$ is the sum of its positive divisors. It is KL-primitive if $\\operatorname{KL}(n)\\ge 0$ and $\\operatorname{KL}(d)<0$ for every positive divisor $d$ of $n$ with $d<n$.\n\nAre there infinitely many positive integers $n$ that are odd, deficient, and KL-primitive?",
+          "title": "Infinitely many odd deficient KL-primitive integers",
+          "value": "The question asks whether infinitely many odd integers with divisor sum below twice the integer reach the divisor logarithm threshold while every positive proper divisor falls below it."
+        },
+        "zh": {
+          "statement": "对正整数 $n$，定义\n$$\n\\operatorname{KL}(n)=\\sum_{d\\mid n} d\\log\\!\\left(\\frac{d}{2\\varphi(d)}\\right).\n$$\n其中 $\\varphi$ 是欧拉函数，求和遍及 $n$ 的所有正因子，包括 $1$ 与 $n$。设 $\\sigma(n)$ 为 $n$ 的正因子之和。若 $\\sigma(n)<2n$，则称 $n$ 为亏数。若 $\\operatorname{KL}(n)\\ge 0$，且 $n$ 的每个满足 $d<n$ 的正因子 $d$ 都有 $\\operatorname{KL}(d)<0$，则称 $n$ 为 KL 本原数。\n\n是否有无穷多个同时为奇数、亏数和 KL 本原数的正整数 $n$？",
+          "title": "同时为奇数和亏数的 KL 本原数是否有无穷多个",
+          "value": "该问题询问，在正因子和严格小于自身两倍的奇数中，是否有无穷多个整数在达到因子对数和阈值的同时，其所有正真因子均低于该阈值。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Joshua Zelinsky",
+          "Kyle Zhang"
+        ],
+        "locator": "Section Four, page twelve, the second numbered question after Conjecture Fifteen and Definition One. Section One, page two, the definition of deficiency and Equation Six.",
+        "path": "README.md",
+        "prior_credit": "Joshua Zelinsky and Kyle Zhang posed the question. The Trureturing problem dossier gives a later written proof. Its construction uses products of odd primes above an arbitrary bound and retains oddness when passing to the least positive divisor with nonnegative KL.",
+        "revision": "27de981bb66fd89f2499a66b1b58f06f9c50c4a4",
+        "sha256": "a65f783dd84749aa40ee1cdaef6e599a3a36a62ab68d32beb92c289d95c58521"
+      },
+      "state": "preparing",
+      "target_digest": "5bcaf44cea5d00b5eeb82abf900059c5285c93afd2b50ebaf4b97263c1e831de"
+    }
+  }
 }
